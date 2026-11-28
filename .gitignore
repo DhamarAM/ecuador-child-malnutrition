@@ -1,0 +1,37 @@
+# Secrets & credentials
+.env
+.env.*
+!.env.example
+*secrets*
+*credentials*
+*service_account*.json
+*key.json
+*.pem
+*.key
+
+# Survey microdata, documents and local storage: ENDI contains child-level
+# health records and is redistributed only by INEC
+data/
+*.dta
+*.pdf
+*.shp
+*.shx
+*.dbf
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+.mypy_cache/
+.ruff_cache/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Logs
+logs/

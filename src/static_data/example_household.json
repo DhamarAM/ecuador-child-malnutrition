@@ -1,0 +1,22 @@
+{
+  "area": "Rural",
+  "region": "Sierra",
+  "province": "Chimborazo",
+  "prioritized_parish": "Priorizadas",
+  "ethnicity": "Mestiza/o",
+  "sex": "Hombre",
+  "civil_registry": "Si",
+  "father_in_household": "Si",
+  "mother_in_household": "Si",
+  "income_quintile": "Quintil 1",
+  "income_poverty": "Pobreza por ingresos",
+  "unmet_basic_needs_poverty": "Pobreza por NBI",
+  "receives_human_development_bonus": "Si",
+  "receives_1000_days_bonus": "No",
+  "age_months": 14.0,
+  "altitude_m": 2750.0,
+  "mother_education": 2.0,
+  "household_size": 6,
+  "children_under_five": 2,
+  "log_income_per_capita": 3.9
+}

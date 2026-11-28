@@ -1,0 +1,36 @@
+# Cloud: Google Cloud (Storage, Secret Manager, Cloud SQL, Vertex AI) and AWS S3
+google-cloud-storage==3.10.1
+google-cloud-secret-manager==2.18.0
+google-auth==2.53.0
+cloud-sql-python-connector[pg8000]==1.18.4
+pgvector==0.4.2
+boto3==1.40.2
+
+# LLM providers
+google-genai==2.7.0
+openai==1.109.1
+anthropic==2.14.0
+
+# API and application wiring
+fastapi==0.121.3
+uvicorn==0.38.0
+inject==5.3.0
+python-decouple==3.8
+pydantic==2.11.7
+loguru==0.7.2
+tenacity==9.1.4
+psutil==7.0.0
+
+# Data and modelling
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.2.2
+matplotlib==3.8.0
+pypdf==5.9.0
+
+# Development / test tooling
+pytest==8.4.2
+pytest-cov==7.0.0
+httpx==0.28.1
+ruff==0.5.7
+mypy==1.10.1

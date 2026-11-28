@@ -1,0 +1,56 @@
+{
+  "source": "Plan Estratégico Intersectorial para la Prevención y Reducción de la Desnutrición Crónica Infantil (Ecuador), paquete priorizado de atenciones",
+  "note": "Intervention names are kept in Spanish, as published by the Government of Ecuador.",
+  "tiers": {
+    "high": [
+      "Registro de nacimiento",
+      "Otorgamiento del número de cédula",
+      "Agua segura para consumo humano, (clorada), saneamiento e higiene en los hogares.",
+      "Vacunación rotavirus (2 dosis) y neumococo (3 dosis)",
+      "Vacuna BCG (1 dosis)",
+      "Vacuna Hepatitis B (1 dosis)",
+      "Vacuna Pentavalente (3 dosis)",
+      "Prescripción de hierro más ácido fólico de acuerdo a la Norma (al menos 5 controles)",
+      "Vacuna DPT (Difteria, Tétanos, Tos ferina) (1 dosis)",
+      "Vacuna SRP (Sarampión, Rubeola, Parotiditis) (2 dosis)",
+      "Control de crecimiento: De 0 a 8 meses (1 control mensual) y de 8 a 12 meses (1 control bimestral) y de 12 a 23 meses (1 control trimestral) 3 valoraciones de hemoglobina de 6 a 23 meses 29 días de edad (semestralmente)",
+      "Realizar transferencias monetarias variables condicionadas a mujeres gestantes en extrema pobreza y hogares en extrema pobreza con niñas, niños de hasta 24 meses de edad."
+    ],
+    "medium": [
+      "Valoración de hemoglobina",
+      "Vacuna Influenza estacional pediátrica, de 6 a 12 meses de edad (2 dosis)",
+      "Vacuna Influenza estacional pediátrica, de 12 a 23 meses de edad (1 dosis)",
+      "Suplementación con hierro y micronutrientes en menores de 23 meses 29 días de edad",
+      "Suplementación con megadosis de vitamina A de 6 a 24 meses de edad"
+    ],
+    "low": [
+      "Vacuna fIPV (2 dosis)",
+      "Vacuna bOPV (2 dosis)",
+      "Vacuna Fiebre amarilla (1 dosis)",
+      "Vacuna Varicela (1 dosis)",
+      "Educación nutricional y preparación de alimentos."
+    ]
+  },
+  "prenatal": [
+    "Un control prenatal mensual (o al menos 5 controles durante el embarazo)",
+    "Planificación del parto y transporte",
+    "Ecos obstétricos (al menos 3)",
+    "Sesiones de educación prenatal",
+    "Sesiones de consejería en educación prenatal, planificación familiar, lavado de manos, higiene alimentaria, alimentación saludable y agua segura.",
+    "Control post parto incluye entrega de hierro, educación en alimentación saludable, lactancia materna, planificación familiar, cuidado del Recién Nacido (al menos 3 controles)",
+    "Apego precoz, pinzamiento y corte oportuno del cordón umbilical y lactancia materna dentro de la primera hora de vida",
+    "Tamizaje metabólico de 4-28 días del recién nacido",
+    "Vacuna dT, según historia vacunal a gestantes",
+    "Vacuna Influenza estacional adulto a gestantes",
+    "Diagnóstico y tratamiento de anemia",
+    "Exámenes de laboratorio de VIH, VDRL y EMO (Emo al primer control y según necesidad) antes de la semana 20 la primera ronda de exámenes y después de la semana 20 la segunda ronda)",
+    "Pruebas rápidas de STORCH (sífilis, toxoplasmosis, rubéola citomegalovirus, herpes simple y VIH)",
+    "Examen de tamizaje de VIH: primer trimestre, segundo trimestre, tercer trimestre, parto, postparto",
+    "Proteinuria después de la semana 20",
+    "Sesiones de educación en lactancia materna exclusiva de 0 a 6 meses de edad mensualmente.",
+    "Sesiones de educación en lactancia materna continua y alimentación complementaria de 6 a 23 meses 29 días de edad, de acuerdo a la norma del MSP",
+    "Grupos de apoyo a la lactancia materna en establecimientos de primer y segundo nivel de atención",
+    "Garantizar el acceso y permanencia en un entorno seguro de las gestantes en el sistema nacional de educación articulando su atención en el sistema de salud.",
+    "Prevención del embarazo adolescente y prevención de violencia."
+  ]
+}

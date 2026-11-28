@@ -1,0 +1,26 @@
+[tool.pytest.ini_options]
+testpaths = ["src/tests"]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::FutureWarning"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "N", "SIM"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["src"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+ignore_missing_imports = true
+exclude = ["src/tests/"]
+# Interfaces are resolved by their abstract class on purpose (src/utils/dependencies.py);
+# mypy reports any abstract class passed as type[T] (python/mypy#4717)
+disable_error_code = ["type-abstract"]
+
+[tool.ruff.lint.flake8-bugbear]
+# FastAPI's dependency declarations are evaluated once on purpose
+extend-immutable-calls = ["fastapi.Depends", "fastapi.Header", "src.api.helpers.auth.require_role"]
