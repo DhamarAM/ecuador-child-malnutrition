@@ -9,19 +9,21 @@ interchangeable LLM providers (Gemini on Vertex AI, OpenAI, Claude).
 
 ![Stunting by province](docs/figures/province_map.png)
 
-## Origin
+## Origin and authorship
 
-The scorecard idea won the REDNI child-malnutrition challenge in October 2023 (a
-proposal of a team of two): a social worker records a handful of answers about a
+The scorecard idea won the REDNI child-malnutrition challenge in October 2023, as a
+proposal by a team of two: a social worker records a handful of answers about a
 family, each answer adds points, and the total (0-100) places the child in a
 high, medium or low risk tier, each tied to a package of public services. A
 scorecard was chosen over black-box models on purpose: decisions about who
 receives public aid have to be explainable to the people affected.
 
-This repository rebuilds that idea in 2026: the outcome now follows the official
-definition and is validated against INEC, the evaluation is honest about what can
-be predicted before a home visit, the score is audited for fairness, and an LLM
-layer turns each score into a verified visit sheet.
+**The ideas come from that 2023 team proposal; all the code in this repository was
+written from scratch by me in 2026.** No code from the 2023 proposal is reused. The
+rebuild goes beyond the original: the outcome now follows the official definition
+and is validated against INEC, the evaluation is honest about what can be predicted
+before a home visit, the score is audited for fairness, and an LLM layer turns each
+score into a verified visit sheet.
 
 ## What it does
 
